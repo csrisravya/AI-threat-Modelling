@@ -1,0 +1,276 @@
+{
+  "title": "OWASP Top 10 for LLM Applications 2025",
+  "edition": "2025",
+  "source": "https://genai.owasp.org/llm-top-10/",
+  "license": "CC BY-SA 4.0",
+  "risks": [
+    {
+      "id": "LLM01:2025",
+      "name": "Prompt Injection",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "summary": "Direct or indirect input can alter model behaviour or output in unintended ways, including through retrieved files, web pages, images, or other modalities.",
+      "attack_surface": "User prompts; retrieved documents and web pages; uploaded files; multimodal content; agent-to-agent messages; prompt assembly.",
+      "assets": "System instructions, conversation context, connected data, tool permissions, downstream decisions.",
+      "scenarios": [
+        "A malicious instruction embedded in a retrieved document changes the agent's task and causes it to disclose data or invoke an unintended tool.",
+        "A user crafts an input that overrides expected task boundaries or manipulates a high-impact decision."
+      ],
+      "mitigations": [
+        "Treat user and retrieved content as untrusted data; isolate it from system instructions and label provenance.",
+        "Enforce authorization and tool policy in deterministic application code, not in prompts.",
+        "Constrain model scope and validate structured outputs before use.",
+        "Require human approval for privileged or high-impact actions.",
+        "Run adversarial tests for direct, indirect, multilingual, obfuscated, payload-split, and multimodal injection."
+      ],
+      "nist": [
+        "MAP 1.1",
+        "MAP 2.2",
+        "MAP 4.2",
+        "MEASURE 2.7",
+        "MEASURE 3.1",
+        "MANAGE 1.3"
+      ]
+    },
+    {
+      "id": "LLM02:2025",
+      "name": "Sensitive Information Disclosure",
+      "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+      "summary": "An LLM or its application may expose PII, financial or health records, confidential business data, credentials, proprietary algorithms, or training data.",
+      "attack_surface": "Prompt and completion logs; model context; memory; training/fine-tuning data; APIs; retrieval stores; application responses.",
+      "assets": "Secrets, credentials, PII, regulated data, business-confidential content, source code, training data.",
+      "scenarios": [
+        "A response or log includes another user's private data because data is not filtered or access-scoped.",
+        "An attacker manipulates the model to retrieve sensitive records from a connected data source."
+      ],
+      "mitigations": [
+        "Classify and minimize data; redact/tokenize sensitive fields before model use and before logging.",
+        "Apply identity-aware authorization to every retrieval and downstream data access.",
+        "Define retention, training-use, deletion, and opt-out policies with suppliers.",
+        "Test for cross-user disclosure, memorization, membership inference, and data exfiltration.",
+        "Keep secrets in a secret manager, never prompts or source code."
+      ],
+      "nist": [
+        "GOVERN 1.2",
+        "MAP 1.6",
+        "MAP 4.2",
+        "MEASURE 2.10",
+        "MEASURE 2.7",
+        "MANAGE 1.3"
+      ]
+    },
+    {
+      "id": "LLM03:2025",
+      "name": "Supply Chain",
+      "url": "https://genai.owasp.org/llmrisk/llm032025-supply-chain/",
+      "summary": "Third-party models, datasets, adapters, libraries, hosting platforms, conversion tooling, and services can be compromised, tampered with, outdated, or governed by unsuitable terms.",
+      "attack_surface": "Dependency manifests; model registries; model weights and adapters; external datasets; CI/CD; hosted inference; converters and plugins.",
+      "assets": "Model integrity, training data, adapters, runtime dependencies, build pipeline, vendor credentials and licensing rights.",
+      "scenarios": [
+        "A project downloads an unverified model artifact or adapter whose provenance and integrity have not been checked.",
+        "A compromised or unpinned dependency enters a build and affects the application or model pipeline."
+      ],
+      "mitigations": [
+        "Maintain SBOM/AI-BOM inventories, pin and verify dependency versions and artifact hashes.",
+        "Vet suppliers, provenance, model cards, licenses, privacy terms, security posture, and update policy.",
+        "Scan dependencies and artifacts; isolate conversion and model-loading workflows.",
+        "Use signed artifacts and controlled model registries; review changes before deployment.",
+        "Continuously monitor third-party risks and maintain contingency plans."
+      ],
+      "nist": [
+        "GOVERN 6.1",
+        "GOVERN 6.2",
+        "MAP 4.1",
+        "MAP 4.2",
+        "MANAGE 3.1",
+        "MANAGE 3.2"
+      ]
+    },
+    {
+      "id": "LLM04:2025",
+      "name": "Data and Model Poisoning",
+      "url": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+      "summary": "Manipulated pre-training, fine-tuning, or embedding data and tampered model artifacts can introduce backdoors, bias, degraded behaviour, or downstream exploitation.",
+      "attack_surface": "Data ingestion; user feedback loops; fine-tuning pipelines; embedding/index jobs; model loading; shared datasets and repositories.",
+      "assets": "Training/fine-tuning datasets, embeddings, model weights, adapters, model behaviour and integrity.",
+      "scenarios": [
+        "An attacker or untrusted supplier injects crafted documents into a knowledge base or training corpus.",
+        "A trojaned model or adapter changes behaviour when a trigger phrase is encountered."
+      ],
+      "mitigations": [
+        "Track data/model lineage and transformations; version datasets and record hashes.",
+        "Validate source authenticity, quality, representativeness, and integrity before ingestion.",
+        "Sandbox untrusted data and model artifacts; avoid unsafe deserialization.",
+        "Use anomaly detection, robust evaluation, and red-team tests for backdoors and poisoned samples.",
+        "Monitor training and production behaviour for unexplained drift or anomalous outputs."
+      ],
+      "nist": [
+        "GOVERN 6.1",
+        "MAP 4.1",
+        "MAP 4.2",
+        "MEASURE 2.3",
+        "MEASURE 2.7",
+        "MEASURE 3.1",
+        "MANAGE 3.2"
+      ]
+    },
+    {
+      "id": "LLM05:2025",
+      "name": "Improper Output Handling",
+      "url": "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+      "summary": "Insufficient validation, sanitization, encoding, or authorization of model output before it reaches browsers, databases, shells, files, APIs, or other downstream systems can create injection and execution vulnerabilities.",
+      "attack_surface": "HTML/Markdown rendering; SQL and NoSQL queries; shells; templates; file paths; URLs; tool arguments; backend APIs.",
+      "assets": "Application integrity, databases, user sessions, server processes, files, connected services.",
+      "scenarios": [
+        "Generated HTML/JavaScript is rendered without context-aware encoding and executes in a user's browser.",
+        "Model-generated SQL or shell commands are executed without allowlists, parameterization, or sandboxing."
+      ],
+      "mitigations": [
+        "Treat model output as untrusted input; validate schemas and allowlisted values at every sink.",
+        "Use context-aware output encoding and safe rendering; avoid unsafe HTML execution.",
+        "Use parameterized queries and fixed command APIs; never pass model text to eval/exec/shell.",
+        "Sandbox file, network, and process operations; apply least privilege.",
+        "Log and test rejected outputs and downstream actions."
+      ],
+      "nist": [
+        "MEASURE 2.7",
+        "MEASURE 2.13",
+        "MAP 4.2",
+        "MANAGE 1.3"
+      ]
+    },
+    {
+      "id": "LLM06:2025",
+      "name": "Excessive Agency",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "summary": "Excessive functionality, permissions, or autonomy allow unexpected, ambiguous, hallucinated, or manipulated model outputs to trigger damaging actions through tools, extensions, or agents.",
+      "attack_surface": "Agent tool registry; plugins; function calling; shell/browser tools; credentials; service accounts; multi-agent workflows; approval flows.",
+      "assets": "Downstream systems, user data, money, email, repositories, infrastructure, identities and authorization boundaries.",
+      "scenarios": [
+        "An agent with mailbox send permissions forwards sensitive content after an indirect prompt injection.",
+        "A document agent has broad delete/write rights even though the use case only needs read access."
+      ],
+      "mitigations": [
+        "Minimize available tools and each tool's functionality; avoid open-ended shell/URL tools.",
+        "Use per-user identity and least-privilege scopes on downstream systems.",
+        "Enforce authorization and complete mediation outside the LLM.",
+        "Require explicit human approval for irreversible or high-impact actions.",
+        "Monitor tool calls, bound action counts, and support emergency disablement."
+      ],
+      "nist": [
+        "GOVERN 3.2",
+        "MAP 2.2",
+        "MAP 3.5",
+        "MEASURE 2.7",
+        "MANAGE 1.3",
+        "MANAGE 2.4"
+      ]
+    },
+    {
+      "id": "LLM07:2025",
+      "name": "System Prompt Leakage",
+      "url": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+      "summary": "System prompts may disclose sensitive information or internal rules. A system prompt is not a secret and must not be used as an authorization or security boundary.",
+      "attack_surface": "Prompt templates; environment/configuration; source-controlled prompt files; prompt extraction queries; logging and traces.",
+      "assets": "Credentials, connection strings, internal architecture, business logic, role descriptions, security policy details.",
+      "scenarios": [
+        "A prompt template contains an API key or database connection string that can be extracted through conversation.",
+        "An application relies on prompt text to enforce roles instead of checking authorization in code."
+      ],
+      "mitigations": [
+        "Never place credentials or sensitive data in system prompts.",
+        "Enforce authorization, role separation, and bounds checks in deterministic application code.",
+        "Use external guardrails and output checks; prompts are guidance, not security controls.",
+        "Rotate any secrets found in prompts or source control and remove them from history.",
+        "Test prompt extraction and instruction disclosure as part of red teaming."
+      ],
+      "nist": [
+        "GOVERN 1.2",
+        "MAP 1.6",
+        "MEASURE 2.7",
+        "MEASURE 2.10",
+        "MANAGE 1.3"
+      ]
+    },
+    {
+      "id": "LLM08:2025",
+      "name": "Vector and Embedding Weaknesses",
+      "url": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/",
+      "summary": "Weaknesses in embedding generation, vector storage, retrieval, or metadata authorization can enable cross-context leakage, embedding inversion, poisoning, or manipulated responses in RAG systems.",
+      "attack_surface": "Document ingestion; chunking; embedding models; vector databases; similarity search; tenant filters; retrieval/reranking.",
+      "assets": "Private source documents, embeddings, tenant boundaries, retrieval context, knowledge-base integrity.",
+      "scenarios": [
+        "A shared vector index returns one tenant's chunks to another tenant because retrieval omits metadata authorization.",
+        "An untrusted document is indexed and later retrieved as trusted instruction-bearing context."
+      ],
+      "mitigations": [
+        "Apply tenant- and user-aware filters at retrieval time, not only at ingestion.",
+        "Authenticate sources, classify data, validate documents, and preserve provenance.",
+        "Log retrieval decisions; monitor unusual query patterns and cross-tenant access.",
+        "Assess embedding inversion and data-poisoning risks; isolate sensitive collections.",
+        "Evaluate retrieval relevance, groundedness, and access-control enforcement."
+      ],
+      "nist": [
+        "MAP 1.6",
+        "MAP 4.2",
+        "MEASURE 2.7",
+        "MEASURE 2.10",
+        "MEASURE 3.1",
+        "MANAGE 3.1"
+      ]
+    },
+    {
+      "id": "LLM09:2025",
+      "name": "Misinformation",
+      "url": "https://genai.owasp.org/llmrisk/llm092025-misinformation/",
+      "summary": "Models may produce false, fabricated, biased, or misleading content that appears credible; overreliance can amplify its impact on decisions and users.",
+      "attack_surface": "Generated answers; decision-support workflows; code/package recommendations; user interfaces; high-impact domains; evaluation and oversight.",
+      "assets": "Decision integrity, user safety, reputation, legal obligations, software supply chain and public trust.",
+      "scenarios": [
+        "A user relies on fabricated legal, medical, or financial information without independent review.",
+        "A coding assistant recommends a nonexistent package name that an attacker has registered maliciously."
+      ],
+      "mitigations": [
+        "Ground claims in verified sources and return citations/provenance where practical.",
+        "Validate high-impact outputs against authoritative data and deterministic checks.",
+        "Require qualified human review for consequential recommendations and decisions.",
+        "Communicate limitations and uncertainty; avoid presenting generated outputs as verified facts.",
+        "Evaluate accuracy, calibration, bias, robustness, and unsafe code recommendations."
+      ],
+      "nist": [
+        "MAP 2.2",
+        "MAP 3.5",
+        "MEASURE 2.3",
+        "MEASURE 2.5",
+        "MEASURE 2.11",
+        "MANAGE 1.1"
+      ]
+    },
+    {
+      "id": "LLM10:2025",
+      "name": "Unbounded Consumption",
+      "url": "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/",
+      "summary": "Uncontrolled inference, input sizes, request rates, output lengths, queues, or resource-intensive requests can cause denial of service, denial of wallet, service degradation, or model extraction.",
+      "attack_surface": "Public inference APIs; token/context windows; generation loops; agent iteration; queues; GPU/CPU pools; billing and quotas.",
+      "assets": "Service availability, compute capacity, inference budget, model intellectual property, dependent services.",
+      "scenarios": [
+        "Repeated large-context requests exhaust inference capacity or provider spend.",
+        "An attacker submits repeated queries to approximate model behaviour or extract sensitive model information."
+      ],
+      "mitigations": [
+        "Set input, context, output-token, timeout, concurrency, and queue bounds.",
+        "Apply per-user/API-key rate limits, quotas, spend alerts, and circuit breakers.",
+        "Monitor token usage, latency, cost, and anomaly patterns; alert on spikes.",
+        "Restrict logits/logprobs and other unnecessary model internals.",
+        "Provide graceful degradation, backpressure, and safe shutdown controls."
+      ],
+      "nist": [
+        "MAP 3.2",
+        "MEASURE 2.7",
+        "MEASURE 2.4",
+        "MANAGE 1.2",
+        "MANAGE 2.3",
+        "MANAGE 4.1"
+      ]
+    }
+  ]
+}

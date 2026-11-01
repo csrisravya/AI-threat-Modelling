@@ -1,0 +1,1470 @@
+{
+  "title": "NIST AI Risk Management Framework 1.0",
+  "publication": "NIST AI 100-1, January 2023",
+  "source": "https://doi.org/10.6028/NIST.AI.100-1",
+  "functions": {
+    "GOVERN": {
+      "categories": [
+        [
+          "GOVERN 1",
+          "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+          [
+            [
+              "1.1",
+              "Understand, manage, and document legal and regulatory requirements involving AI.",
+              "legal regulatory compliance"
+            ],
+            [
+              "1.2",
+              "Integrate trustworthy AI characteristics into organizational policies and practices.",
+              "trustworthy privacy security safety fairness transparency"
+            ],
+            [
+              "1.3",
+              "Scale risk-management activity to organizational risk tolerance.",
+              "risk tolerance risk appetite"
+            ],
+            [
+              "1.4",
+              "Establish transparent risk-management processes and outcomes.",
+              "risk management policy procedure"
+            ],
+            [
+              "1.5",
+              "Plan ongoing monitoring and periodic review; define roles and review frequency.",
+              "periodic review monitoring owner responsibility"
+            ],
+            [
+              "1.6",
+              "Inventory AI systems and resource them according to risk priorities.",
+              "AI inventory model registry system inventory"
+            ],
+            [
+              "1.7",
+              "Safely decommission and phase out AI systems.",
+              "decommission retire shutdown phase out"
+            ]
+          ]
+        ],
+        [
+          "GOVERN 2",
+          "Accountability structures empower, assign, and train people responsible for AI risks.",
+          [
+            [
+              "2.1",
+              "Document roles, responsibilities, and communication lines for AI risk work.",
+              "roles responsibilities accountable owner"
+            ],
+            [
+              "2.2",
+              "Train personnel and partners for their AI risk-management duties.",
+              "training competence education"
+            ],
+            [
+              "2.3",
+              "Executive leadership takes responsibility for AI risk decisions.",
+              "executive leadership board approval"
+            ]
+          ]
+        ],
+        [
+          "GOVERN 3",
+          "Diversity, equity, inclusion, accessibility, and human-AI oversight roles are addressed.",
+          [
+            [
+              "3.1",
+              "Use diverse expertise and perspectives in lifecycle risk decisions.",
+              "diverse interdisciplinary stakeholders"
+            ],
+            [
+              "3.2",
+              "Define and differentiate human-AI roles and oversight responsibilities.",
+              "human oversight human in the loop reviewer"
+            ]
+          ]
+        ],
+        [
+          "GOVERN 4",
+          "Teams foster a culture that considers and communicates AI risk.",
+          [
+            [
+              "4.1",
+              "Promote critical thinking and a safety-first mindset.",
+              "safety first critical thinking safety culture"
+            ],
+            [
+              "4.2",
+              "Document and communicate AI risks and potential impacts.",
+              "risk register impact assessment documentation"
+            ],
+            [
+              "4.3",
+              "Enable AI testing, incident identification, and information sharing.",
+              "incident reporting testing information sharing"
+            ]
+          ]
+        ],
+        [
+          "GOVERN 5",
+          "Processes support robust engagement with relevant AI actors.",
+          [
+            [
+              "5.1",
+              "Collect and prioritize feedback from people outside the development/deployment team.",
+              "stakeholder feedback affected communities"
+            ],
+            [
+              "5.2",
+              "Incorporate adjudicated stakeholder feedback into system design and implementation.",
+              "feedback review design changes user feedback"
+            ]
+          ]
+        ],
+        [
+          "GOVERN 6",
+          "Policies address risks and benefits from third-party software, data, and supply chain.",
+          [
+            [
+              "6.1",
+              "Address third-party risks, including intellectual-property and rights infringement.",
+              "vendor third party supplier licensing IP"
+            ],
+            [
+              "6.2",
+              "Maintain contingency processes for high-risk third-party failures or incidents.",
+              "vendor contingency third party incident"
+            ]
+          ]
+        ]
+      ]
+    },
+    "MAP": {
+      "categories": [
+        [
+          "MAP 1",
+          "The AI system context is established and understood.",
+          [
+            [
+              "1.1",
+              "Document intended purposes, beneficial uses, deployment settings, users, impacts, limitations, and relevant requirements.",
+              "intended purpose use case deployment context users impacts"
+            ],
+            [
+              "1.2",
+              "Use diverse interdisciplinary actors and document their participation.",
+              "interdisciplinary diverse expertise team"
+            ],
+            [
+              "1.3",
+              "Document organizational mission and goals for the AI technology.",
+              "mission business goals objective"
+            ],
+            [
+              "1.4",
+              "Define or re-evaluate business value and context of use.",
+              "business value business context use case"
+            ],
+            [
+              "1.5",
+              "Determine and document organizational risk tolerances.",
+              "risk tolerance appetite"
+            ],
+            [
+              "1.6",
+              "Elicit system requirements and consider socio-technical implications.",
+              "requirements privacy shall user rights socio technical"
+            ]
+          ]
+        ],
+        [
+          "MAP 2",
+          "The AI system is categorized.",
+          [
+            [
+              "2.1",
+              "Define the tasks and methods the AI system supports.",
+              "task generative model classifier recommender"
+            ],
+            [
+              "2.2",
+              "Document knowledge limits and how humans use and oversee system outputs.",
+              "limitations knowledge limits human oversight"
+            ],
+            [
+              "2.3",
+              "Document scientific integrity and TEVV considerations for data and system trustworthiness.",
+              "TEVV test evaluation verification validation representativeness"
+            ]
+          ]
+        ],
+        [
+          "MAP 3",
+          "Capabilities, intended uses, goals, benefits, costs, and benchmarks are understood.",
+          [
+            [
+              "3.1",
+              "Examine and document potential benefits and expected performance.",
+              "benefits performance goals"
+            ],
+            [
+              "3.2",
+              "Examine potential costs and consequences of errors or trustworthiness failures.",
+              "costs impact error risk"
+            ],
+            [
+              "3.3",
+              "Specify application scope based on capability and context.",
+              "scope intended use limits"
+            ],
+            [
+              "3.4",
+              "Define and document operator/practitioner proficiency and relevant standards.",
+              "operator training proficiency standards certification"
+            ],
+            [
+              "3.5",
+              "Define, assess, and document human oversight processes.",
+              "human oversight human review approval"
+            ]
+          ]
+        ],
+        [
+          "MAP 4",
+          "Risks and benefits are mapped for all system components, including third parties.",
+          [
+            [
+              "4.1",
+              "Map technology, legal, and third-party component risks, including IP rights.",
+              "third party dependencies legal risk licensing"
+            ],
+            [
+              "4.2",
+              "Identify and document internal risk controls for system components and third-party AI.",
+              "controls safeguards component third party"
+            ]
+          ]
+        ],
+        [
+          "MAP 5",
+          "Impacts to individuals, groups, communities, organizations, and society are characterized.",
+          [
+            [
+              "5.1",
+              "Document likelihood and magnitude of beneficial and harmful impacts.",
+              "likelihood magnitude impact harms"
+            ],
+            [
+              "5.2",
+              "Engage relevant AI actors and integrate feedback about actual and potential impacts.",
+              "stakeholder engagement feedback communities"
+            ]
+          ]
+        ]
+      ]
+    },
+    "MEASURE": {
+      "categories": [
+        [
+          "MEASURE 1",
+          "Appropriate methods and metrics are identified and applied.",
+          [
+            [
+              "1.1",
+              "Select metrics for significant mapped risks and document what cannot be measured.",
+              "metrics measurement risk"
+            ],
+            [
+              "1.2",
+              "Regularly assess metrics and control effectiveness and update them.",
+              "control effectiveness metrics update"
+            ],
+            [
+              "1.3",
+              "Use internal independent experts, external assessors, domain experts, users, and affected communities as appropriate.",
+              "independent assessor external review domain expert"
+            ]
+          ]
+        ],
+        [
+          "MEASURE 2",
+          "AI systems are evaluated for trustworthy characteristics.",
+          [
+            [
+              "2.1",
+              "Document test sets, metrics, tools, and TEVV methods.",
+              "test set benchmark TEVV"
+            ],
+            [
+              "2.2",
+              "Ensure human-subject evaluations meet applicable requirements and represent relevant populations.",
+              "human subjects representative population"
+            ],
+            [
+              "2.3",
+              "Measure performance/assurance criteria under deployment-like conditions.",
+              "performance evaluation benchmark deployment"
+            ],
+            [
+              "2.4",
+              "Monitor system and component functionality and behaviour in production.",
+              "production monitoring telemetry"
+            ],
+            [
+              "2.5",
+              "Demonstrate validity and reliability and document generalization limits.",
+              "validity reliability accuracy generalization"
+            ],
+            [
+              "2.6",
+              "Evaluate safety and residual risk; demonstrate safe failure and response.",
+              "safety fail safe robustness"
+            ],
+            [
+              "2.7",
+              "Evaluate and document security and resilience.",
+              "security resilience penetration test threat"
+            ],
+            [
+              "2.8",
+              "Examine and document transparency and accountability risks.",
+              "transparency accountability audit"
+            ],
+            [
+              "2.9",
+              "Explain and validate the model and interpret outputs in context.",
+              "explainability interpretability explanation"
+            ],
+            [
+              "2.10",
+              "Examine and document AI privacy risks.",
+              "privacy PII data protection"
+            ],
+            [
+              "2.11",
+              "Evaluate and document fairness and bias.",
+              "fairness bias discrimination"
+            ],
+            [
+              "2.12",
+              "Assess and document environmental impact and sustainability.",
+              "environmental sustainability energy"
+            ],
+            [
+              "2.13",
+              "Evaluate and document the effectiveness of TEVV metrics and processes.",
+              "TEVV effectiveness test process"
+            ]
+          ]
+        ],
+        [
+          "MEASURE 3",
+          "Mechanisms track identified AI risks over time.",
+          [
+            [
+              "3.1",
+              "Track known, unanticipated, and emergent risks using deployed-context evidence.",
+              "risk tracking emergent monitoring"
+            ],
+            [
+              "3.2",
+              "Track risks that are difficult to assess or lack metrics.",
+              "uncertainty unmeasured qualitative"
+            ],
+            [
+              "3.3",
+              "Establish end-user and impacted-community feedback and appeal channels.",
+              "feedback appeal user reporting"
+            ]
+          ]
+        ],
+        [
+          "MEASURE 4",
+          "Feedback about measurement efficacy is gathered and assessed.",
+          [
+            [
+              "4.1",
+              "Connect risk measurement to deployment context and expert consultation.",
+              "deployment context expert consultation"
+            ],
+            [
+              "4.2",
+              "Use relevant actors to validate trustworthy performance across the lifecycle.",
+              "trustworthiness review actor validation"
+            ],
+            [
+              "4.3",
+              "Document performance changes based on actor consultation and field data.",
+              "performance improvement decline field data"
+            ]
+          ]
+        ]
+      ]
+    },
+    "MANAGE": {
+      "categories": [
+        [
+          "MANAGE 1",
+          "Risks identified through MAP and MEASURE are prioritized and managed.",
+          [
+            [
+              "1.1",
+              "Determine whether the system meets intended objectives and should proceed.",
+              "go no go deployment decision"
+            ],
+            [
+              "1.2",
+              "Prioritize risk treatment using impact, likelihood, and available resources.",
+              "prioritize likelihood impact resources"
+            ],
+            [
+              "1.3",
+              "Develop and document responses for high-priority risks.",
+              "mitigation treatment transfer avoid accept"
+            ],
+            [
+              "1.4",
+              "Document negative residual risks for downstream acquirers and end users.",
+              "residual risk documented"
+            ]
+          ]
+        ],
+        [
+          "MANAGE 2",
+          "Strategies maximize benefits and minimize negative impacts.",
+          [
+            [
+              "2.1",
+              "Account for management resources and viable non-AI alternatives.",
+              "resources non AI alternative"
+            ],
+            [
+              "2.2",
+              "Sustain the value of deployed AI systems.",
+              "maintenance sustain lifecycle"
+            ],
+            [
+              "2.3",
+              "Respond to and recover from previously unknown risks.",
+              "recovery unknown risk response"
+            ],
+            [
+              "2.4",
+              "Supersede, disengage, or deactivate systems with outcomes inconsistent with intended use.",
+              "deactivate shutdown rollback disable"
+            ]
+          ]
+        ],
+        [
+          "MANAGE 3",
+          "Third-party AI risks and benefits are managed.",
+          [
+            [
+              "3.1",
+              "Monitor risks and benefits from third-party resources and apply controls.",
+              "third party vendor supplier monitor"
+            ],
+            [
+              "3.2",
+              "Monitor pre-trained models as part of regular maintenance.",
+              "pretrained model model registry maintenance"
+            ]
+          ]
+        ],
+        [
+          "MANAGE 4",
+          "Risk treatments, incident response/recovery, and communication are documented and monitored.",
+          [
+            [
+              "4.1",
+              "Implement post-deployment monitoring, feedback, appeal, override, decommissioning, incident response, and recovery plans.",
+              "post deployment monitoring incident response appeal override"
+            ],
+            [
+              "4.2",
+              "Integrate measurable continual-improvement activities and regular engagement.",
+              "continual improvement review updates"
+            ],
+            [
+              "4.3",
+              "Communicate, track, respond to, and recover from incidents and errors.",
+              "incident communication response recovery"
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "controls": [
+    {
+      "id": "GOVERN 1.1",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Understand, manage, and document legal and regulatory requirements involving AI.",
+      "signals": [
+        "legal",
+        "regulatory",
+        "compliance"
+      ]
+    },
+    {
+      "id": "GOVERN 1.2",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Integrate trustworthy AI characteristics into organizational policies and practices.",
+      "signals": [
+        "trustworthy",
+        "privacy",
+        "security",
+        "safety",
+        "fairness",
+        "transparency"
+      ]
+    },
+    {
+      "id": "GOVERN 1.3",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Scale risk-management activity to organizational risk tolerance.",
+      "signals": [
+        "risk",
+        "tolerance",
+        "risk",
+        "appetite"
+      ]
+    },
+    {
+      "id": "GOVERN 1.4",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Establish transparent risk-management processes and outcomes.",
+      "signals": [
+        "risk",
+        "management",
+        "policy",
+        "procedure"
+      ]
+    },
+    {
+      "id": "GOVERN 1.5",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Plan ongoing monitoring and periodic review; define roles and review frequency.",
+      "signals": [
+        "periodic",
+        "review",
+        "monitoring",
+        "owner",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "GOVERN 1.6",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Inventory AI systems and resource them according to risk priorities.",
+      "signals": [
+        "AI",
+        "inventory",
+        "model",
+        "registry",
+        "system",
+        "inventory"
+      ]
+    },
+    {
+      "id": "GOVERN 1.7",
+      "function": "GOVERN",
+      "category": "GOVERN 1",
+      "category_description": "Policies, processes, procedures, and practices for AI risk management are in place, transparent, and effective.",
+      "outcome": "Safely decommission and phase out AI systems.",
+      "signals": [
+        "decommission",
+        "retire",
+        "shutdown",
+        "phase",
+        "out"
+      ]
+    },
+    {
+      "id": "GOVERN 2.1",
+      "function": "GOVERN",
+      "category": "GOVERN 2",
+      "category_description": "Accountability structures empower, assign, and train people responsible for AI risks.",
+      "outcome": "Document roles, responsibilities, and communication lines for AI risk work.",
+      "signals": [
+        "roles",
+        "responsibilities",
+        "accountable",
+        "owner"
+      ]
+    },
+    {
+      "id": "GOVERN 2.2",
+      "function": "GOVERN",
+      "category": "GOVERN 2",
+      "category_description": "Accountability structures empower, assign, and train people responsible for AI risks.",
+      "outcome": "Train personnel and partners for their AI risk-management duties.",
+      "signals": [
+        "training",
+        "competence",
+        "education"
+      ]
+    },
+    {
+      "id": "GOVERN 2.3",
+      "function": "GOVERN",
+      "category": "GOVERN 2",
+      "category_description": "Accountability structures empower, assign, and train people responsible for AI risks.",
+      "outcome": "Executive leadership takes responsibility for AI risk decisions.",
+      "signals": [
+        "executive",
+        "leadership",
+        "board",
+        "approval"
+      ]
+    },
+    {
+      "id": "GOVERN 3.1",
+      "function": "GOVERN",
+      "category": "GOVERN 3",
+      "category_description": "Diversity, equity, inclusion, accessibility, and human-AI oversight roles are addressed.",
+      "outcome": "Use diverse expertise and perspectives in lifecycle risk decisions.",
+      "signals": [
+        "diverse",
+        "interdisciplinary",
+        "stakeholders"
+      ]
+    },
+    {
+      "id": "GOVERN 3.2",
+      "function": "GOVERN",
+      "category": "GOVERN 3",
+      "category_description": "Diversity, equity, inclusion, accessibility, and human-AI oversight roles are addressed.",
+      "outcome": "Define and differentiate human-AI roles and oversight responsibilities.",
+      "signals": [
+        "human",
+        "oversight",
+        "human",
+        "in",
+        "the",
+        "loop",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "GOVERN 4.1",
+      "function": "GOVERN",
+      "category": "GOVERN 4",
+      "category_description": "Teams foster a culture that considers and communicates AI risk.",
+      "outcome": "Promote critical thinking and a safety-first mindset.",
+      "signals": [
+        "safety",
+        "first",
+        "critical",
+        "thinking",
+        "safety",
+        "culture"
+      ]
+    },
+    {
+      "id": "GOVERN 4.2",
+      "function": "GOVERN",
+      "category": "GOVERN 4",
+      "category_description": "Teams foster a culture that considers and communicates AI risk.",
+      "outcome": "Document and communicate AI risks and potential impacts.",
+      "signals": [
+        "risk",
+        "register",
+        "impact",
+        "assessment",
+        "documentation"
+      ]
+    },
+    {
+      "id": "GOVERN 4.3",
+      "function": "GOVERN",
+      "category": "GOVERN 4",
+      "category_description": "Teams foster a culture that considers and communicates AI risk.",
+      "outcome": "Enable AI testing, incident identification, and information sharing.",
+      "signals": [
+        "incident",
+        "reporting",
+        "testing",
+        "information",
+        "sharing"
+      ]
+    },
+    {
+      "id": "GOVERN 5.1",
+      "function": "GOVERN",
+      "category": "GOVERN 5",
+      "category_description": "Processes support robust engagement with relevant AI actors.",
+      "outcome": "Collect and prioritize feedback from people outside the development/deployment team.",
+      "signals": [
+        "stakeholder",
+        "feedback",
+        "affected",
+        "communities"
+      ]
+    },
+    {
+      "id": "GOVERN 5.2",
+      "function": "GOVERN",
+      "category": "GOVERN 5",
+      "category_description": "Processes support robust engagement with relevant AI actors.",
+      "outcome": "Incorporate adjudicated stakeholder feedback into system design and implementation.",
+      "signals": [
+        "feedback",
+        "review",
+        "design",
+        "changes",
+        "user",
+        "feedback"
+      ]
+    },
+    {
+      "id": "GOVERN 6.1",
+      "function": "GOVERN",
+      "category": "GOVERN 6",
+      "category_description": "Policies address risks and benefits from third-party software, data, and supply chain.",
+      "outcome": "Address third-party risks, including intellectual-property and rights infringement.",
+      "signals": [
+        "vendor",
+        "third",
+        "party",
+        "supplier",
+        "licensing",
+        "IP"
+      ]
+    },
+    {
+      "id": "GOVERN 6.2",
+      "function": "GOVERN",
+      "category": "GOVERN 6",
+      "category_description": "Policies address risks and benefits from third-party software, data, and supply chain.",
+      "outcome": "Maintain contingency processes for high-risk third-party failures or incidents.",
+      "signals": [
+        "vendor",
+        "contingency",
+        "third",
+        "party",
+        "incident"
+      ]
+    },
+    {
+      "id": "MAP 1.1",
+      "function": "MAP",
+      "category": "MAP 1",
+      "category_description": "The AI system context is established and understood.",
+      "outcome": "Document intended purposes, beneficial uses, deployment settings, users, impacts, limitations, and relevant requirements.",
+      "signals": [
+        "intended",
+        "purpose",
+        "use",
+        "case",
+        "deployment",
+        "context",
+        "users",
+        "impacts"
+      ]
+    },
+    {
+      "id": "MAP 1.2",
+      "function": "MAP",
+      "category": "MAP 1",
+      "category_description": "The AI system context is established and understood.",
+      "outcome": "Use diverse interdisciplinary actors and document their participation.",
+      "signals": [
+        "interdisciplinary",
+        "diverse",
+        "expertise",
+        "team"
+      ]
+    },
+    {
+      "id": "MAP 1.3",
+      "function": "MAP",
+      "category": "MAP 1",
+      "category_description": "The AI system context is established and understood.",
+      "outcome": "Document organizational mission and goals for the AI technology.",
+      "signals": [
+        "mission",
+        "business",
+        "goals",
+        "objective"
+      ]
+    },
+    {
+      "id": "MAP 1.4",
+      "function": "MAP",
+      "category": "MAP 1",
+      "category_description": "The AI system context is established and understood.",
+      "outcome": "Define or re-evaluate business value and context of use.",
+      "signals": [
+        "business",
+        "value",
+        "business",
+        "context",
+        "use",
+        "case"
+      ]
+    },
+    {
+      "id": "MAP 1.5",
+      "function": "MAP",
+      "category": "MAP 1",
+      "category_description": "The AI system context is established and understood.",
+      "outcome": "Determine and document organizational risk tolerances.",
+      "signals": [
+        "risk",
+        "tolerance",
+        "appetite"
+      ]
+    },
+    {
+      "id": "MAP 1.6",
+      "function": "MAP",
+      "category": "MAP 1",
+      "category_description": "The AI system context is established and understood.",
+      "outcome": "Elicit system requirements and consider socio-technical implications.",
+      "signals": [
+        "requirements",
+        "privacy",
+        "shall",
+        "user",
+        "rights",
+        "socio",
+        "technical"
+      ]
+    },
+    {
+      "id": "MAP 2.1",
+      "function": "MAP",
+      "category": "MAP 2",
+      "category_description": "The AI system is categorized.",
+      "outcome": "Define the tasks and methods the AI system supports.",
+      "signals": [
+        "task",
+        "generative",
+        "model",
+        "classifier",
+        "recommender"
+      ]
+    },
+    {
+      "id": "MAP 2.2",
+      "function": "MAP",
+      "category": "MAP 2",
+      "category_description": "The AI system is categorized.",
+      "outcome": "Document knowledge limits and how humans use and oversee system outputs.",
+      "signals": [
+        "limitations",
+        "knowledge",
+        "limits",
+        "human",
+        "oversight"
+      ]
+    },
+    {
+      "id": "MAP 2.3",
+      "function": "MAP",
+      "category": "MAP 2",
+      "category_description": "The AI system is categorized.",
+      "outcome": "Document scientific integrity and TEVV considerations for data and system trustworthiness.",
+      "signals": [
+        "TEVV",
+        "test",
+        "evaluation",
+        "verification",
+        "validation",
+        "representativeness"
+      ]
+    },
+    {
+      "id": "MAP 3.1",
+      "function": "MAP",
+      "category": "MAP 3",
+      "category_description": "Capabilities, intended uses, goals, benefits, costs, and benchmarks are understood.",
+      "outcome": "Examine and document potential benefits and expected performance.",
+      "signals": [
+        "benefits",
+        "performance",
+        "goals"
+      ]
+    },
+    {
+      "id": "MAP 3.2",
+      "function": "MAP",
+      "category": "MAP 3",
+      "category_description": "Capabilities, intended uses, goals, benefits, costs, and benchmarks are understood.",
+      "outcome": "Examine potential costs and consequences of errors or trustworthiness failures.",
+      "signals": [
+        "costs",
+        "impact",
+        "error",
+        "risk"
+      ]
+    },
+    {
+      "id": "MAP 3.3",
+      "function": "MAP",
+      "category": "MAP 3",
+      "category_description": "Capabilities, intended uses, goals, benefits, costs, and benchmarks are understood.",
+      "outcome": "Specify application scope based on capability and context.",
+      "signals": [
+        "scope",
+        "intended",
+        "use",
+        "limits"
+      ]
+    },
+    {
+      "id": "MAP 3.4",
+      "function": "MAP",
+      "category": "MAP 3",
+      "category_description": "Capabilities, intended uses, goals, benefits, costs, and benchmarks are understood.",
+      "outcome": "Define and document operator/practitioner proficiency and relevant standards.",
+      "signals": [
+        "operator",
+        "training",
+        "proficiency",
+        "standards",
+        "certification"
+      ]
+    },
+    {
+      "id": "MAP 3.5",
+      "function": "MAP",
+      "category": "MAP 3",
+      "category_description": "Capabilities, intended uses, goals, benefits, costs, and benchmarks are understood.",
+      "outcome": "Define, assess, and document human oversight processes.",
+      "signals": [
+        "human",
+        "oversight",
+        "human",
+        "review",
+        "approval"
+      ]
+    },
+    {
+      "id": "MAP 4.1",
+      "function": "MAP",
+      "category": "MAP 4",
+      "category_description": "Risks and benefits are mapped for all system components, including third parties.",
+      "outcome": "Map technology, legal, and third-party component risks, including IP rights.",
+      "signals": [
+        "third",
+        "party",
+        "dependencies",
+        "legal",
+        "risk",
+        "licensing"
+      ]
+    },
+    {
+      "id": "MAP 4.2",
+      "function": "MAP",
+      "category": "MAP 4",
+      "category_description": "Risks and benefits are mapped for all system components, including third parties.",
+      "outcome": "Identify and document internal risk controls for system components and third-party AI.",
+      "signals": [
+        "controls",
+        "safeguards",
+        "component",
+        "third",
+        "party"
+      ]
+    },
+    {
+      "id": "MAP 5.1",
+      "function": "MAP",
+      "category": "MAP 5",
+      "category_description": "Impacts to individuals, groups, communities, organizations, and society are characterized.",
+      "outcome": "Document likelihood and magnitude of beneficial and harmful impacts.",
+      "signals": [
+        "likelihood",
+        "magnitude",
+        "impact",
+        "harms"
+      ]
+    },
+    {
+      "id": "MAP 5.2",
+      "function": "MAP",
+      "category": "MAP 5",
+      "category_description": "Impacts to individuals, groups, communities, organizations, and society are characterized.",
+      "outcome": "Engage relevant AI actors and integrate feedback about actual and potential impacts.",
+      "signals": [
+        "stakeholder",
+        "engagement",
+        "feedback",
+        "communities"
+      ]
+    },
+    {
+      "id": "MEASURE 1.1",
+      "function": "MEASURE",
+      "category": "MEASURE 1",
+      "category_description": "Appropriate methods and metrics are identified and applied.",
+      "outcome": "Select metrics for significant mapped risks and document what cannot be measured.",
+      "signals": [
+        "metrics",
+        "measurement",
+        "risk"
+      ]
+    },
+    {
+      "id": "MEASURE 1.2",
+      "function": "MEASURE",
+      "category": "MEASURE 1",
+      "category_description": "Appropriate methods and metrics are identified and applied.",
+      "outcome": "Regularly assess metrics and control effectiveness and update them.",
+      "signals": [
+        "control",
+        "effectiveness",
+        "metrics",
+        "update"
+      ]
+    },
+    {
+      "id": "MEASURE 1.3",
+      "function": "MEASURE",
+      "category": "MEASURE 1",
+      "category_description": "Appropriate methods and metrics are identified and applied.",
+      "outcome": "Use internal independent experts, external assessors, domain experts, users, and affected communities as appropriate.",
+      "signals": [
+        "independent",
+        "assessor",
+        "external",
+        "review",
+        "domain",
+        "expert"
+      ]
+    },
+    {
+      "id": "MEASURE 2.1",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Document test sets, metrics, tools, and TEVV methods.",
+      "signals": [
+        "test",
+        "set",
+        "benchmark",
+        "TEVV"
+      ]
+    },
+    {
+      "id": "MEASURE 2.2",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Ensure human-subject evaluations meet applicable requirements and represent relevant populations.",
+      "signals": [
+        "human",
+        "subjects",
+        "representative",
+        "population"
+      ]
+    },
+    {
+      "id": "MEASURE 2.3",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Measure performance/assurance criteria under deployment-like conditions.",
+      "signals": [
+        "performance",
+        "evaluation",
+        "benchmark",
+        "deployment"
+      ]
+    },
+    {
+      "id": "MEASURE 2.4",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Monitor system and component functionality and behaviour in production.",
+      "signals": [
+        "production",
+        "monitoring",
+        "telemetry"
+      ]
+    },
+    {
+      "id": "MEASURE 2.5",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Demonstrate validity and reliability and document generalization limits.",
+      "signals": [
+        "validity",
+        "reliability",
+        "accuracy",
+        "generalization"
+      ]
+    },
+    {
+      "id": "MEASURE 2.6",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Evaluate safety and residual risk; demonstrate safe failure and response.",
+      "signals": [
+        "safety",
+        "fail",
+        "safe",
+        "robustness"
+      ]
+    },
+    {
+      "id": "MEASURE 2.7",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Evaluate and document security and resilience.",
+      "signals": [
+        "security",
+        "resilience",
+        "penetration",
+        "test",
+        "threat"
+      ]
+    },
+    {
+      "id": "MEASURE 2.8",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Examine and document transparency and accountability risks.",
+      "signals": [
+        "transparency",
+        "accountability",
+        "audit"
+      ]
+    },
+    {
+      "id": "MEASURE 2.9",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Explain and validate the model and interpret outputs in context.",
+      "signals": [
+        "explainability",
+        "interpretability",
+        "explanation"
+      ]
+    },
+    {
+      "id": "MEASURE 2.10",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Examine and document AI privacy risks.",
+      "signals": [
+        "privacy",
+        "PII",
+        "data",
+        "protection"
+      ]
+    },
+    {
+      "id": "MEASURE 2.11",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Evaluate and document fairness and bias.",
+      "signals": [
+        "fairness",
+        "bias",
+        "discrimination"
+      ]
+    },
+    {
+      "id": "MEASURE 2.12",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Assess and document environmental impact and sustainability.",
+      "signals": [
+        "environmental",
+        "sustainability",
+        "energy"
+      ]
+    },
+    {
+      "id": "MEASURE 2.13",
+      "function": "MEASURE",
+      "category": "MEASURE 2",
+      "category_description": "AI systems are evaluated for trustworthy characteristics.",
+      "outcome": "Evaluate and document the effectiveness of TEVV metrics and processes.",
+      "signals": [
+        "TEVV",
+        "effectiveness",
+        "test",
+        "process"
+      ]
+    },
+    {
+      "id": "MEASURE 3.1",
+      "function": "MEASURE",
+      "category": "MEASURE 3",
+      "category_description": "Mechanisms track identified AI risks over time.",
+      "outcome": "Track known, unanticipated, and emergent risks using deployed-context evidence.",
+      "signals": [
+        "risk",
+        "tracking",
+        "emergent",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "MEASURE 3.2",
+      "function": "MEASURE",
+      "category": "MEASURE 3",
+      "category_description": "Mechanisms track identified AI risks over time.",
+      "outcome": "Track risks that are difficult to assess or lack metrics.",
+      "signals": [
+        "uncertainty",
+        "unmeasured",
+        "qualitative"
+      ]
+    },
+    {
+      "id": "MEASURE 3.3",
+      "function": "MEASURE",
+      "category": "MEASURE 3",
+      "category_description": "Mechanisms track identified AI risks over time.",
+      "outcome": "Establish end-user and impacted-community feedback and appeal channels.",
+      "signals": [
+        "feedback",
+        "appeal",
+        "user",
+        "reporting"
+      ]
+    },
+    {
+      "id": "MEASURE 4.1",
+      "function": "MEASURE",
+      "category": "MEASURE 4",
+      "category_description": "Feedback about measurement efficacy is gathered and assessed.",
+      "outcome": "Connect risk measurement to deployment context and expert consultation.",
+      "signals": [
+        "deployment",
+        "context",
+        "expert",
+        "consultation"
+      ]
+    },
+    {
+      "id": "MEASURE 4.2",
+      "function": "MEASURE",
+      "category": "MEASURE 4",
+      "category_description": "Feedback about measurement efficacy is gathered and assessed.",
+      "outcome": "Use relevant actors to validate trustworthy performance across the lifecycle.",
+      "signals": [
+        "trustworthiness",
+        "review",
+        "actor",
+        "validation"
+      ]
+    },
+    {
+      "id": "MEASURE 4.3",
+      "function": "MEASURE",
+      "category": "MEASURE 4",
+      "category_description": "Feedback about measurement efficacy is gathered and assessed.",
+      "outcome": "Document performance changes based on actor consultation and field data.",
+      "signals": [
+        "performance",
+        "improvement",
+        "decline",
+        "field",
+        "data"
+      ]
+    },
+    {
+      "id": "MANAGE 1.1",
+      "function": "MANAGE",
+      "category": "MANAGE 1",
+      "category_description": "Risks identified through MAP and MEASURE are prioritized and managed.",
+      "outcome": "Determine whether the system meets intended objectives and should proceed.",
+      "signals": [
+        "go",
+        "no",
+        "go",
+        "deployment",
+        "decision"
+      ]
+    },
+    {
+      "id": "MANAGE 1.2",
+      "function": "MANAGE",
+      "category": "MANAGE 1",
+      "category_description": "Risks identified through MAP and MEASURE are prioritized and managed.",
+      "outcome": "Prioritize risk treatment using impact, likelihood, and available resources.",
+      "signals": [
+        "prioritize",
+        "likelihood",
+        "impact",
+        "resources"
+      ]
+    },
+    {
+      "id": "MANAGE 1.3",
+      "function": "MANAGE",
+      "category": "MANAGE 1",
+      "category_description": "Risks identified through MAP and MEASURE are prioritized and managed.",
+      "outcome": "Develop and document responses for high-priority risks.",
+      "signals": [
+        "mitigation",
+        "treatment",
+        "transfer",
+        "avoid",
+        "accept"
+      ]
+    },
+    {
+      "id": "MANAGE 1.4",
+      "function": "MANAGE",
+      "category": "MANAGE 1",
+      "category_description": "Risks identified through MAP and MEASURE are prioritized and managed.",
+      "outcome": "Document negative residual risks for downstream acquirers and end users.",
+      "signals": [
+        "residual",
+        "risk",
+        "documented"
+      ]
+    },
+    {
+      "id": "MANAGE 2.1",
+      "function": "MANAGE",
+      "category": "MANAGE 2",
+      "category_description": "Strategies maximize benefits and minimize negative impacts.",
+      "outcome": "Account for management resources and viable non-AI alternatives.",
+      "signals": [
+        "resources",
+        "non",
+        "AI",
+        "alternative"
+      ]
+    },
+    {
+      "id": "MANAGE 2.2",
+      "function": "MANAGE",
+      "category": "MANAGE 2",
+      "category_description": "Strategies maximize benefits and minimize negative impacts.",
+      "outcome": "Sustain the value of deployed AI systems.",
+      "signals": [
+        "maintenance",
+        "sustain",
+        "lifecycle"
+      ]
+    },
+    {
+      "id": "MANAGE 2.3",
+      "function": "MANAGE",
+      "category": "MANAGE 2",
+      "category_description": "Strategies maximize benefits and minimize negative impacts.",
+      "outcome": "Respond to and recover from previously unknown risks.",
+      "signals": [
+        "recovery",
+        "unknown",
+        "risk",
+        "response"
+      ]
+    },
+    {
+      "id": "MANAGE 2.4",
+      "function": "MANAGE",
+      "category": "MANAGE 2",
+      "category_description": "Strategies maximize benefits and minimize negative impacts.",
+      "outcome": "Supersede, disengage, or deactivate systems with outcomes inconsistent with intended use.",
+      "signals": [
+        "deactivate",
+        "shutdown",
+        "rollback",
+        "disable"
+      ]
+    },
+    {
+      "id": "MANAGE 3.1",
+      "function": "MANAGE",
+      "category": "MANAGE 3",
+      "category_description": "Third-party AI risks and benefits are managed.",
+      "outcome": "Monitor risks and benefits from third-party resources and apply controls.",
+      "signals": [
+        "third",
+        "party",
+        "vendor",
+        "supplier",
+        "monitor"
+      ]
+    },
+    {
+      "id": "MANAGE 3.2",
+      "function": "MANAGE",
+      "category": "MANAGE 3",
+      "category_description": "Third-party AI risks and benefits are managed.",
+      "outcome": "Monitor pre-trained models as part of regular maintenance.",
+      "signals": [
+        "pretrained",
+        "model",
+        "model",
+        "registry",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "MANAGE 4.1",
+      "function": "MANAGE",
+      "category": "MANAGE 4",
+      "category_description": "Risk treatments, incident response/recovery, and communication are documented and monitored.",
+      "outcome": "Implement post-deployment monitoring, feedback, appeal, override, decommissioning, incident response, and recovery plans.",
+      "signals": [
+        "post",
+        "deployment",
+        "monitoring",
+        "incident",
+        "response",
+        "appeal",
+        "override"
+      ]
+    },
+    {
+      "id": "MANAGE 4.2",
+      "function": "MANAGE",
+      "category": "MANAGE 4",
+      "category_description": "Risk treatments, incident response/recovery, and communication are documented and monitored.",
+      "outcome": "Integrate measurable continual-improvement activities and regular engagement.",
+      "signals": [
+        "continual",
+        "improvement",
+        "review",
+        "updates"
+      ]
+    },
+    {
+      "id": "MANAGE 4.3",
+      "function": "MANAGE",
+      "category": "MANAGE 4",
+      "category_description": "Risk treatments, incident response/recovery, and communication are documented and monitored.",
+      "outcome": "Communicate, track, respond to, and recover from incidents and errors.",
+      "signals": [
+        "incident",
+        "communication",
+        "response",
+        "recovery"
+      ]
+    }
+  ],
+  "control_count": 72,
+  "note": "Concise outcome summaries are paraphrased from the supplied NIST AI 100-1 PDF tables 1\u20134. This is an evidence-mapping aid, not a certification or compliance determination."
+}
